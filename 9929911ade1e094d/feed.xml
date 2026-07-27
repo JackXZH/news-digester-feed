@@ -5,11 +5,29 @@
     <link>https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/</link>
     <description>Auto-generated audio summaries of my subscribed podcasts (AI, markets, venture, careers).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 26 Jul 2026 01:20:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 27 Jul 2026 15:46:22 +0000</lastBuildDate>
     <itunes:author>News Digester</itunes:author>
     <itunes:summary>Auto-generated audio summaries of my subscribed podcasts (AI, markets, venture, careers).</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Jared Isaacman: NASA&#x27;s Moon Base by 2028, Optimus Robots on the Moon, The Truth About UFOs | Ep #274</title>
+      <description>Audio summary. Source: https://traffic.megaphone.fm/DVVTS1596453089.mp3</description>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4843b8b0-8628-11f1-93b2-cbaeafb4528b</guid>
+      <enclosure url="https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/audio/4843b8b0-8628-11f1-93b2-cbaeafb4528b.mp3" length="1615392" type="audio/mpeg"/>
+      <itunes:duration>4:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20VC: Leading Anthropic&#x27;s First Ever Round | Will Open Source Threaten Anthropic&#x27;s Business | Do Margins Matter in a World of AI | Why Triple, Triple, Double, Double is Not Good Enough Today | Why Series A is Hard Today with Matt Murphy @ Menlo</title>
+      <description>Audio summary. Source: https://traffic.libsyn.com/secure/thetwentyminutevc/Matt_Murphy__Menlo_Ventures_V2.mp3?dest-id=240976</description>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">382275b1-de4a-44d8-815f-ab886c3b108d</guid>
+      <enclosure url="https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/audio/382275b1-de4a-44d8-815f-ab886c3b108d.mp3" length="1555632" type="audio/mpeg"/>
+      <itunes:duration>4:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>20VC: Mercor CPO on Revenue Concentration from Frontier Labs | Why Large Enterprise is Scared to Partner with Frontier Labs | Why Small Specialised Models is the Future with Osvald Nitski</title>
       <description>Audio summary. Source: https://traffic.libsyn.com/secure/thetwentyminutevc/20Product__Osvald_Nitski__Mercor.mp3?dest-id=240976</description>
