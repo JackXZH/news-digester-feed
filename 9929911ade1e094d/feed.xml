@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>News Digester — AI/Tech Briefings</title>
+    <title>TL;DL Podcast Digester</title>
     <link>https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/</link>
-    <description>Auto-generated audio summaries of my subscribed podcasts (AI, markets, venture, careers).</description>
+    <description>AI-generated audio summaries of top AI, tech, venture &amp; markets podcasts. Curated by Jack.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 28 Jul 2026 21:28:44 +0000</lastBuildDate>
-    <itunes:author>News Digester</itunes:author>
-    <itunes:summary>Auto-generated audio summaries of my subscribed podcasts (AI, markets, venture, careers).</itunes:summary>
+    <lastBuildDate>Tue, 28 Jul 2026 21:43:37 +0000</lastBuildDate>
+    <itunes:author>Jack</itunes:author>
+    <itunes:summary>AI-generated audio summaries of top AI, tech, venture &amp; markets podcasts. Curated by Jack.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <itunes:image href="https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/cover.jpg"/>
     <image>
       <url>https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/cover.jpg</url>
-      <title>News Digester — AI/Tech Briefings</title>
+      <title>TL;DL Podcast Digester</title>
       <link>https://jackxzh.github.io/news-digester-feed/9929911ade1e094d/</link>
     </image>
     <item>
